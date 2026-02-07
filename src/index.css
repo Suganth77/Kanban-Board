@@ -1,0 +1,138 @@
+* {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans",
+    "Helvetica Neue", sans-serif;
+}
+
+.main-title{
+  padding: 20px;
+}
+.kanban-board {
+  display: flex;
+  gap: 16px;
+  padding: 20px;
+}
+
+.kanban-column {
+  background: #f8fafc;
+  border-radius: 10px;
+  padding: 10px;
+  width: 300px;
+}
+.kanban-columns {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.column-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+  color: white;
+  border-radius: 8px;
+}
+
+.column-header.blue {
+  background: #2563eb;
+}
+.column-header.orange {
+  background: #f97316;
+}
+.column-header.green {
+  background: #10b981;
+}
+
+.column-header button {
+  margin-left: auto;
+  background: white;
+  border: none;
+  border-radius: 6px;
+  width: 30px;
+  cursor: pointer;
+}
+
+.count {
+  background: rgba(255, 255, 255, 0.3);
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+.add-card{
+  background: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+.add-icon {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  color: #6b7280;
+  transition: color 0.2s ease, transform 0.1s ease;
+}
+
+.add-icon:hover {
+  color: #22c55e; 
+  transform: scale(1.1);
+}
+
+.add-icon:active {
+  transform: scale(0.95);
+}
+
+.kanban-card {
+  background: white;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete-card {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  color: #9ca3af; 
+  transition: color 0.2s ease, transform 0.1s ease;
+}
+
+.delete-card:hover {
+  color: #ef4444; 
+  transform: scale(1.1);
+}
+
+.delete-card:active {
+  transform: scale(0.95);
+}
+
+/* Media queries */
+
+@media (max-width: 768px) {
+  .kanban-board {
+    flex-direction: column;
+  }
+}
+@media (max-width: 640px) {
+  .kanban-columns {
+    grid-template-columns: 1fr;
+  }
+}
+@media (min-width: 641px) and (max-width: 1024px) {
+  .kanban-columns {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
